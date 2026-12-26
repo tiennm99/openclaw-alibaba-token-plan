@@ -1,0 +1,67 @@
+{
+  "name": "openclaw-alibaba-token-plan",
+  "version": "0.1.0",
+  "description": "Image and video generation for OpenClaw on an Alibaba Cloud Model Studio Token Plan",
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "alibaba",
+    "token-plan",
+    "qwen-image",
+    "wan",
+    "happyhorse",
+    "image-generation",
+    "video-generation"
+  ],
+  "license": "Apache-2.0",
+  "author": "tiennm99",
+  "homepage": "https://github.com/tiennm99/openclaw-alibaba-token-plan#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tiennm99/openclaw-alibaba-token-plan.git"
+  },
+  "bugs": "https://github.com/tiennm99/openclaw-alibaba-token-plan/issues",
+  "type": "module",
+  "files": [
+    "index.js",
+    "src",
+    "openclaw.plugin.json"
+  ],
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc",
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.12.21"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.21",
+      "minGatewayVersion": "2026.12.21"
+    },
+    "build": {
+      "openclawVersion": "2026.12.21",
+      "pluginSdkVersion": "2026.12.21"
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "openclaw": "^2026.12.21",
+    "typescript": "^7.1.2"
+  }
+}

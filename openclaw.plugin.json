@@ -1,0 +1,42 @@
+{
+  "id": "alibaba-token-plan",
+  "name": "Alibaba Token Plan",
+  "description": "Image and video generation on an Alibaba Cloud Model Studio Token Plan",
+  "categories": ["media"],
+  "homepage": "https://github.com/tiennm99/openclaw-alibaba-token-plan",
+  "activation": { "onStartup": false },
+  "providers": ["alibaba-token-plan"],
+  "providerNames": { "alibaba-token-plan": "Alibaba Token Plan" },
+  "setup": {
+    "providers": [
+      {
+        "id": "alibaba-token-plan",
+        "envVars": ["ALIBABA_TOKEN_PLAN_API_KEY", "QWEN_TOKEN_PLAN_API_KEY"]
+      }
+    ]
+  },
+  "providerAuthChoices": [
+    {
+      "provider": "alibaba-token-plan",
+      "method": "api-key",
+      "choiceId": "alibaba-token-plan-api-key",
+      "choiceLabel": "Alibaba Token Plan API key",
+      "groupId": "alibaba-token-plan",
+      "groupLabel": "Alibaba Token Plan",
+      "groupHint": "Image and video generation",
+      "onboardingScopes": ["image-generation"],
+      "optionKey": "alibabaTokenPlanApiKey",
+      "cliFlag": "--alibaba-token-plan-api-key",
+      "cliOption": "--alibaba-token-plan-api-key <key>",
+      "cliDescription": "Alibaba Token Plan API key"
+    }
+  ],
+  "contracts": {
+    "imageGenerationProviders": ["alibaba-token-plan"],
+    "videoGenerationProviders": ["alibaba-token-plan"]
+  },
+  "videoGenerationProviderMetadata": {
+    "alibaba-token-plan": { "referenceAudioInputs": true }
+  },
+  "configSchema": { "type": "object", "additionalProperties": false, "properties": {} }
+}
